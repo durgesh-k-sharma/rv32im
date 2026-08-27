@@ -1,0 +1,14 @@
+[package]
+name = "rv-sim"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+rv-isa = { path = "../rv-isa" }
+thiserror = { workspace = true }
+object = { workspace = true }
+
+[dev-dependencies]
+rv-asm = { path = "../rv-asm" }

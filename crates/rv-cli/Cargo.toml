@@ -1,0 +1,14 @@
+[package]
+name = "rv-cli"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+rv-isa = { path = "../rv-isa" }
+rv-asm = { path = "../rv-asm" }
+rv-sim = { path = "../rv-sim" }
+clap = { workspace = true }
+thiserror = { workspace = true }
+codespan-reporting = { workspace = true }

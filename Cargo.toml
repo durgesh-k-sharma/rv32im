@@ -1,0 +1,22 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/rv-isa",
+    "crates/rv-asm",
+    "crates/rv-sim",
+    "crates/rv-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["RV32IM Contributors"]
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/example/rv32im"
+
+[workspace.dependencies]
+thiserror = "2.0"
+proptest = "1.6"
+codespan-reporting = "0.11"
+clap = { version = "4.5", features = ["derive"] }
+object = { version = "0.36", default-features = false, features = ["read_core", "elf"] }
